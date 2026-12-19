@@ -1,0 +1,18 @@
+# Object files
+*.o
+
+# Libraries
+*.a
+*.so
+
+# Executables
+a.out
+/ohjelma
+
+# Build directories
+/build/
+/bin/
+
+# Temporary files
+*.swp
+*~
