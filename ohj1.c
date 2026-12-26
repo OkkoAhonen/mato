@@ -1,3 +1,3 @@
 #include <stdio.h>
 
-for(int i
+for(int i))
